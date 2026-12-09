@@ -12,8 +12,8 @@ RUN apt update --assume-yes && \
     rm -rf /var/lib/apt/lists/*
 
 # Define environment variables for the tags
-ENV COMFYUI_TAG=v0.47.4
-ENV COMFYUI_MANAGER_TAG=4.5
+ENV COMFYUI_TAG=v0.47.5
+ENV COMFYUI_MANAGER_TAG=4.6
 
 # Clones the ComfyUI repository and checks out the specified tag
 RUN git clone https://github.com/Comfy-Org/ComfyUI.git /opt/comfyui && \
